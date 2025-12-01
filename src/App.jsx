@@ -22,8 +22,23 @@ function App() {
 
   return (
     <>
-     <div className="text-center text-warning">
+      <div className="text-center text-danger py-4 bg-success-subtle ">
       <h1>Ciao questa è la tua Lista di elementi </h1>
+
+      <form>
+        <div>
+          <label htmlFor="">  </label>
+          <input type="text" />
+        </div>
+
+        <div>
+          <button></button>
+        </div>
+      </form>
+
+      <ul>
+        <li></li>
+      </ul>
      </div>
     </>
   )
